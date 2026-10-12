@@ -36,3 +36,9 @@ state-reconstruction pass that can still correct some of what's flagged
 wrong here. The full writeup (`paper/`) is in progress and will cover the
 end-to-end numbers, including how accuracy decays with solve speed and
 lighting.
+
+## License
+
+Copyright (c) 2026 Aiden Lowery. All rights reserved. The source is public
+for viewing and reference only; see [`LICENSE`](LICENSE) for terms and for
+the third-party components (MIT-licensed) that keep their own licenses.

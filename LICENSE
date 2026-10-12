@@ -1,0 +1,25 @@
+Copyright (c) 2026 Aiden Lowery. All rights reserved.
+
+This repository is made publicly visible for viewing and reference only.
+No license is granted to use, copy, modify, merge, publish, distribute,
+sublicense, or sell any part of it, or to use it to train machine learning
+models, without prior written permission from the copyright holder.
+
+Viewing the source on GitHub, and forking it within GitHub as permitted by
+GitHub's Terms of Service, is allowed. Neither grants any further rights.
+
+For permission requests, contact aiden.m.lowery@gmail.com.
+
+Third-party components
+----------------------
+
+The following directories contain third-party code under their own licenses,
+which continue to apply to those files and are not affected by the above:
+
+- cv/solver/twophase/  MIT License, (c) 2020 Tom Begley
+                       (see cv/solver/twophase/LICENSE.txt)
+- web/public/flags/    MIT License, (c) 2013 Panayiotis Lipiridis
+                       (see web/public/flags/LICENSE.txt)
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED.
