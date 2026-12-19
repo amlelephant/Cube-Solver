@@ -2,6 +2,18 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## How work gets done (issues → pull requests)
+
+- Work comes from GitHub issues. Issues labeled `claude` are meant for Claude Code.
+- "Work on issue N": read it (`gh issue view N`), branch from an up-to-date `main` as
+  `issue-N-short-name`, commit, push the branch, and open a PR whose body says `Closes #N`
+  (`gh pr create`). If the issue is unclear, ask in the PR or the session instead of guessing.
+- **Never push to `main`. Never merge. Never force-push.** Aiden reviews and merges every PR.
+- On the hq server: big data folders (`ble/training_data`, `ble/move_detector/checkpoints`,
+  `cv/detection/*_dataset`, ...) are links into `/srv/data/cube-solver`. Never commit them,
+  delete them, or replace a link with a real folder. Run long jobs with `lab run`, not in
+  the foreground. `~/lab/AGENT.md` on hq has the rest.
+
 ## What this is
 
 A computer-vision pipeline that verifies a Rubik's Cube solve from webcam
